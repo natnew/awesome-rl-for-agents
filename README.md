@@ -188,6 +188,7 @@ See also **[OpenPipe/ART](#training-systems-and-infrastructure)** for multi-turn
 - **[QMIX: Monotonic Value Function Factorisation for Deep Multi-Agent Reinforcement Learning](https://arxiv.org/abs/1803.11485)** — Foundational cooperative MARL method for learning decentralised policies with centralised value factorisation.
 - **[MAPPO: The Surprising Effectiveness of PPO in Cooperative Multi-Agent Games](https://arxiv.org/abs/2103.01955)** — Strong baseline showing PPO-style methods can be effective in cooperative multi-agent RL.
 - **[Emergent Tool Use From Multi-Agent Autocurricula](https://arxiv.org/abs/1909.07528)** — Environment-driven curriculum and tool-like behaviour from multi-agent **RL** interaction.
+- **[NeuroMAS: Multi-Agent Systems as Neural Networks with Joint Reinforcement Learning](https://arxiv.org/abs/2605.16757)** — Trains role-free LLM agents in a layered communication topology jointly with REINFORCE from one shared terminal reward, using per-agent LoRA adapters.
 - **[PettingZoo](https://pettingzoo.farama.org/)** — Python library providing standardised multi-agent RL environments and APIs.
 - **[Melting Pot](https://github.com/google-deepmind/meltingpot)** — Multi-agent environment suite for studying social interaction, cooperation, competition, and generalisation.
 - **[OpenSpiel](https://openspiel.readthedocs.io/)** — Framework for reinforcement learning and search in games, including self-play and multi-agent decision-making.
