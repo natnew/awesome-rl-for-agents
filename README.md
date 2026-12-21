@@ -240,6 +240,7 @@ See also **[OpenPipe/ART](#training-systems-and-infrastructure)** for multi-turn
 - **[awesome-llm-agents](https://github.com/kaushikb11/awesome-llm-agents)** — Broader LLM agent surveys and systems beyond RL-only.
 - **[awesome-deep-rl](https://github.com/kengz/awesome-deep-rl)** — Deep RL algorithms, libraries, and environments (useful background for agent policy learning).
 - **[awesome-production-machine-learning](https://github.com/EthicalML/awesome-production-machine-learning)** — Production ML patterns; useful when RL training becomes a service.
+- **[ReMynd](https://remyndai.com)** — macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 ---
 
