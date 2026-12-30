@@ -12,8 +12,8 @@
 A curated map of reinforcement learning for agents: systems that learn through interaction with environments, tools, APIs, users, other agents or the physical world. The list covers agent environments, rollouts, credit assignment, reward design, tool-use learning, multi-agent RL, embodied agents and the LLM post-training methods that increasingly power agentic behaviour.
 
 
-It currently indexes <!--entry-count-->99<!--/entry-count--> curated resources, with a machine-readable copy in [`data/resources.json`](data/resources.json) kept in sync by [`scripts/build_index.py`](scripts/build_index.py).
-It currently indexes <!--entry-count-->99<!--/entry-count--> curated resources, with a machine-readable copy in [`data/resources.json`](data/resources.json) kept in sync by [`scripts/build_index.py`](scripts/build_index.py).
+It currently indexes <!--entry-count-->100<!--/entry-count--> curated resources, with a machine-readable copy in [`data/resources.json`](data/resources.json) kept in sync by [`scripts/build_index.py`](scripts/build_index.py).
+It currently indexes <!--entry-count-->100<!--/entry-count--> curated resources, with a machine-readable copy in [`data/resources.json`](data/resources.json) kept in sync by [`scripts/build_index.py`](scripts/build_index.py).
 
 > **RL for agents** here means optimising behaviour through a loop: the agent observes state, chooses an action (tool call, API request, message to a user or another agent, or a physical control), the environment transitions, a reward or verification signal is returned, and trajectories update the policy. That is broader than **RL for LLM behaviour alone** (instruction following, preference alignment, and trace-only updates without an environment-mediated transition)—but those methods increasingly train the **backbones** of tool-using and embodied agents, so they appear as their own slice below.
 
@@ -169,6 +169,7 @@ See also **[OpenPipe/ART](#training-systems-and-infrastructure)** for multi-turn
 - **[DeepSeek-R1: Incentivizing Reasoning Capability in LLMs via Reinforcement Learning](https://arxiv.org/abs/2501.12948)** — Large-scale RL (including a cold-start-free variant) that elicits long-horizon reasoning, using verifiable rewards on math and code.
 - **[Kimi k1.5: Scaling Reinforcement Learning with LLMs](https://arxiv.org/abs/2501.12599)** — RL recipe scaling long-context reasoning with policy optimisation and length control over reasoning rollouts.
 - **[STaR: Bootstrapping Reasoning With Reasoning](https://arxiv.org/abs/2203.14465)** — Self-taught reasoner that filters and reuses model-generated rationales as training data; an early grow-and-filter precursor to RL on reasoning traces.
+- **[Tail-Likelihood Reinforcement Learning](https://arxiv.org/abs/2609.02987)** — **TailRL** maximises the log-probability of exceeding a randomly chosen reward threshold via a drop-in change to the GRPO/RLOO advantage, so critic-free policy-gradient training on continuous verifiable rewards targets the upper tail of the reward distribution rather than the mean; experiments cover object localisation, text-maze navigation, GUI grounding and code optimisation ([code](https://github.com/Zanette-Labs/TailRL)).
 
 ## RLHF, RLAIF and preference optimisation for agent backbones
 
