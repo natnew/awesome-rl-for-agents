@@ -1,5 +1,5 @@
 {
-  "count": 99,
+  "count": 100,
   "resources": [
     {
       "title": "WebArena: A Realistic Web Environment for Building Autonomous Agents",
@@ -441,6 +441,13 @@
       "section": "RL for reasoning agents",
       "tier": "adjacent",
       "description": "Self-taught reasoner that filters and reuses model-generated rationales as training data; an early grow-and-filter precursor to RL on reasoning traces."
+    },
+    {
+      "title": "Tail-Likelihood Reinforcement Learning",
+      "url": "https://arxiv.org/abs/2609.02987",
+      "section": "RL for reasoning agents",
+      "tier": "adjacent",
+      "description": "**TailRL** maximises the log-probability of exceeding a randomly chosen reward threshold via a drop-in change to the GRPO/RLOO advantage, so critic-free policy-gradient training on continuous verifiable rewards targets the upper tail of the reward distribution rather than the mean; experiments cover object localisation, text-maze navigation, GUI grounding and code optimisation ([code](https://github.com/Zanette-Labs/TailRL))."
     },
     {
       "title": "Reinforcement Learning for LLM Post-Training: A Survey",
