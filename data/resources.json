@@ -1,5 +1,5 @@
 {
-  "count": 99,
+  "count": 100,
   "resources": [
     {
       "title": "WebArena: A Realistic Web Environment for Building Autonomous Agents",
@@ -553,6 +553,13 @@
       "section": "Multi-agent reinforcement learning",
       "tier": "adjacent",
       "description": "Framework for reinforcement learning and search in games, including self-play and multi-agent decision-making."
+    },
+    {
+      "title": "A Data-Driven Discretized CS:GO Simulation Environment to Facilitate Strategic Multi-Agent Planning Research",
+      "url": "https://arxiv.org/abs/2509.06355",
+      "section": "Multi-agent reinforcement learning",
+      "tier": "adjacent",
+      "description": "**DECOY**, a PettingZoo-compatible environment in which agents choose waypoint-level moves through the AEC interaction loop while models trained on tournament data resolve combat outcomes ([code](https://github.com/HATS-ICT/decoy))."
     },
     {
       "title": "MetaGPT: Meta Programming for A Multi-Agent Collaborative Framework",
